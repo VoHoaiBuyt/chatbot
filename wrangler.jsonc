@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "chatbot",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "chatbot_db",
+			"database_id": "42dfa108-93e0-4fee-bebe-53b92c1aae49"
+		}
+	]
+}
